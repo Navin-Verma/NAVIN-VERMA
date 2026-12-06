@@ -72,6 +72,12 @@ src="https://img.shields.io/badge/Data_Analytics-008272?style=for-the-badge&logo
 
 
 ---
+## 📜 Certificates & Credentials
+
+<p align="center">   <a href="Certificates/Navin Verma Alvionx Certificate.jfif">     <img src="Certificates/Navin Verma Alvionx Certificate.jfif" width="400" alt="Alvionx Data Analyst Internship Certificate">   </a>   <a href="Certificates/CryptonicAreaInternshipCompletion.jfif">     <img src="Certificates/CryptonicAreaInternshipCompletion.jfif" width="400" alt="Cryptonic Area Python Programmer Internship Certificate">   </a> </p>
+
+<p align="center">   <a href="CertificatesHackerRankPythonCertification.jfif">     <img src="Certificates/HackerRankPythonCertification.jfif" width="400" alt="Python Programmar Certificate">   </a>   <a href="Certificates/GenerativeAIMastermind.jfif">     <img src="Certificates/GenerativeAIMastermind.jfif" width="400" alt="Generative AI Mastermind Certificate">   </a> </p>
+
 
 ## 🛠️ Technical Skills & Tools
 
