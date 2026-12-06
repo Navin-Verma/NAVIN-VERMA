@@ -1,4 +1,4 @@
-# Hi, I'm Navin Verma 👋
+<h1 align="center">Hi, I'm Navin Verma 👋</h1>
 
 ### Data & AI Enthusiast | Aspiring Data Analyst | Python Developer
 
