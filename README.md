@@ -42,15 +42,6 @@ Currently, I'm strengthening my analytical skills, exploring Python's data scien
 
 ## 💼 Professional Experience
 
-<details open>
-<summary><strong>Data Analytics Intern | Oasis Infobyte</strong> · December 2026 – January 2027</summary>
-
-- Currently gaining practical exposure to data analytics through internship assignments.
-- Working with data analysis concepts, preprocessing, and visualization.
-- Applying Python-based tools and analytical techniques to practical tasks.
-
-</details>
-
 <details>
 <summary><strong>Data Analyst Intern | Alvionx</strong> · September 2026 – October 2026</summary>
 
