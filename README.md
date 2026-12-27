@@ -125,15 +125,16 @@ Power BI · DAX · Microsoft Excel
 
 Here are some of my projects across Data Analytics, Python Development, Database Management, and Data Visualization.
 
-| Project                                                                                                                     | Description                                                                                                                         | Technologies                      |
-| :-------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------- |
-| 📈 [Sales Performance Dashboard](https://github.com/Navin-Verma/Sales-Performance-Dashboard)                                | An interactive dashboard for analyzing sales performance, tracking business KPIs, and exploring trends across products and regions. | Power BI, Excel, DAX              |
-| 📊 [Excel Sales Analysis Dashboard](https://github.com/Navin-Verma/Excel-Sales-Analysis-Dashboard)                          | An Excel-based analytics project focused on sales performance, data analysis, and interactive dashboard development.                | Excel, Pivot Tables, Charts       |
-| 🗄️ [Library Management System](https://github.com/Navin-Verma/Library-Management-System-MySQL)                             | A database-driven application for managing library records, book inventory, and availability using relational database concepts.    | Python, MySQL, OOP                |
-| 📇 [Contact Management System](https://github.com/Navin-Verma/Contact-Management-System-GUI-Based)                          | A GUI-based application for managing contact information with persistent data storage and an interactive interface.                 | Python, Tkinter, JSON             |
-| 📉 [Mini Data Analysis & Visualization System](https://github.com/Navin-Verma/Mini-Data-Analysis-Data-Visualisation-System) | A Python-based project exploring data analysis and visualization workflows to process information and present meaningful results.   | Python, Pandas, NumPy, Matplotlib |
-| 💰 [Personal Expense Tracker](https://github.com/Navin-Verma/Personal-Expense-Tracker-GUI-Based)                            | A GUI-based application for recording, managing, and organizing personal expenses.                                                  | Python, Tkinter, File Handling    |
-
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| 📈 [Sales Performance Dashboard](https://github.com/Navin-Verma/Sales-Performance-Dashboard) | An interactive dashboard for analyzing sales performance, tracking business KPIs, and exploring trends across products and regions. | Power BI, Excel, DAX |
+| 📊 [Excel Sales Analysis Dashboard](https://github.com/Navin-Verma/Excel-Sales-Analysis-Dashboard) | An Excel-based analytics project focused on sales performance, data analysis, and interactive dashboard development. | Excel, Pivot Tables, Charts |
+| 🛍️ [Retail Sales Exploratory Data Analysis](https://github.com/Navin-Verma/Retail-Sales-Exploratory-Data-Analysis) | An exploratory data analysis project focused on examining retail sales data, identifying patterns, analyzing trends, and extracting meaningful business insights. | Python, Pandas, NumPy, Matplotlib, Seaborn |
+| 🚢 [Titanic Dataset Cleaning](https://github.com/Navin-Verma/Titanic-Dataset-Cleaning) | A data cleaning project involving missing value treatment, duplicate checks, data standardization, outlier detection, and data quality assessment. | Python, Pandas, NumPy, Matplotlib, Seaborn |
+| 🗄️ [Library Management System](https://github.com/Navin-Verma/Library-Management-System-MySQL) | A database-driven application for managing library records, book inventory, and availability using relational database concepts. | Python, MySQL, OOP |
+| 📇 [Contact Management System](https://github.com/Navin-Verma/Contact-Management-System-GUI-Based) | A GUI-based application for managing contact information with persistent data storage and an interactive interface. | Python, Tkinter, JSON |
+| 📉 [Mini Data Analysis & Visualization System](https://github.com/Navin-Verma/Mini-Data-Analysis-Data-Visualisation-System) | A Python-based project exploring data analysis and visualization workflows to process information and present meaningful results. | Python, Pandas, NumPy, Matplotlib |
+| 💰 [Personal Expense Tracker](https://github.com/Navin-Verma/Personal-Expense-Tracker-GUI-Based) | A GUI-based application for recording, managing, and organizing personal expenses. | Python, Tkinter, File Handling |
 ---
 
 ## 🚀 Currently Working On
