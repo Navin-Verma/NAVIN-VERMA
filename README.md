@@ -69,6 +69,8 @@ src="https://img.shields.io/badge/Data_Analytics-008272?style=for-the-badge&logo
 
 <p align="center">   <a href="CertificatesHackerRankPythonCertification.jfif">     <img src="Certificates/HackerRankPythonCertification.jfif" width="400" alt="Python Programmar Certificate">   </a>   <a href="Certificates/GenerativeAIMastermind.jfif">     <img src="Certificates/GenerativeAIMastermind.jfif" width="400" alt="Generative AI Mastermind Certificate">   </a> </p>
 
+<p align="center">   <a href="Certificates/Kaggle Pandas Certification.png">     <img src="Certificates/Kaggle Pandas Certification.png" width="400" alt="Pandas Library Certification">   </a> </p>
+
 
 ## 🛠️ Technical Skills & Tools
 
